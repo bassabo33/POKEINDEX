@@ -133,7 +133,7 @@ if st.button("產生搜尋字串", type="primary", use_container_width=True):
         limit
     )
 
-    result = "&".join(names)
+    result = ",".join(names)
 
     # 下方清單：C、E 欄保留重複
     rows = generate_list(
